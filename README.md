@@ -10,9 +10,9 @@ Each tester gets six free calendar months from their first successful activation
 
 GlazeSSH will publish downloads by desktop platform as installers are verified. There is no payment or automatic subscription when your beta ends.
 
-- [Product website and beta availability](https://keithjasper83.github.io/glazessh/)
-- [Beta terms](https://keithjasper83.github.io/glazessh/beta-terms.html)
-- [Activation privacy](https://keithjasper83.github.io/glazessh/privacy.html)
-- [Press kit and brand assets](https://keithjasper83.github.io/glazessh/press.html)
+- [Product website and beta availability](https://glazessh.kjdev.uk/)
+- [Beta terms](https://glazessh.kjdev.uk/beta-terms.html)
+- [Activation privacy](https://glazessh.kjdev.uk/privacy.html)
+- [Press kit and brand assets](https://glazessh.kjdev.uk/press.html)
 
-This repository contains the public website and branding.
+This repository contains GlazeSSH branding and links to the product website.
