@@ -13,6 +13,6 @@ GlazeSSH will publish downloads by desktop platform as installers are verified. 
 - [Product website and beta availability](https://keithjasper83.github.io/glazessh/)
 - [Beta terms](https://keithjasper83.github.io/glazessh/beta-terms.html)
 - [Activation privacy](https://keithjasper83.github.io/glazessh/privacy.html)
-- [Press card](https://keithjasper83.github.io/glazessh/assets/marketing-card.png)
+- [Press kit and brand assets](https://keithjasper83.github.io/glazessh/press.html)
 
 This repository contains the public website and branding.
